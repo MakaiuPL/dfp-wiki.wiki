@@ -1,5 +1,87 @@
 
 # Zrzuty ekranu poszczególnych akcji
+
+# Instrukcja
+## Admin 
+
+### [Dodaj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
+`/admin/dodaj_pytanie`
+- Przycisk ❌ obok odpowiedzi usuwa odpowiedź (Minimalna ilość odpowiedzi - 2)
+- Przycisk "Dodaj odpowiedź" dodaje pole wprowadzania dla kolejnej odpowiedzi
+- Przycisk "Dalej" zapisuje pytanie wraz z odpowiedziami do bazy danych.
+
+### [Edytuj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
+(Admin > Pokaz pytania > (Kliknij na pytanie))
+`/admin/edytuj_pytanie/<id>`
+- By edytować pytanie, trzeba kliknąć odnośnik interesującego nas pytania na stronie widoku pytań
+- Przycisk ❌ obok odpowiedzi usuwa odpowiedź (Minimalna ilość odpowiedzi - 2)
+- Przycisk "Dodaj warunki" przenosi użytkownika na stronę zarządzania warunkami.
+- Przycisk "Zapisz" zapisuje pytanie wraz z odpowiedziami do bazy danych.
+
+## [Pokaż pytania](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania)
+(Admin > Pokaż pytania)
+`/admin/pokaz_pytania`
+- Strzałka obok pytania przełącza widoczność listy przypisanych mu odpowiedzi 
+- Każde pytanie jest odnośnikiem które przenosi użytkownika na edycje wybranego pytania
+
+### [Dodaj Warunki](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie--dodaj-warunki)
+(Admin > Pokaż pytania > (Kliknij na pytanie) > Dodaj warunki)
+`/admin/dodaj_warunek/<id>`
+Dodawanie warunku odbywa się poprzez wybranie pytania, interesującej nas odpowiedzi, i wybranie typu różne lub równe
+- Przycisk "Dodaj warunek" dodaje warunek do listy poniżej z wczesniej wypełnionych danych.
+- Przyciski ⬆️ ⬇️ ❌ zarządzają danym warunkiem
+  - ⬆️ Przenosi warunek o pozycje wyżej
+  - ⬇️ Przenosi warunek o pozycje niżej
+  - ❌ Usuwa warunek
+- Przycisk "Dodaj OR" dodaje warunek 
+- Przycisk "Dodaj" wysyła wszystkie ustawione warunku do bazy danych.
+Każdy warunek nie mający pomiędzy OR jest traktowany jako zestaw warunków który musi być spełniony w całości
+Chcąc wstawić warunek np. 101 = a or 101 = b należy:
+- Dodać warunek 101 = a
+- Dodać OR
+- Dodać warunek 101 = b
+
+### [Dodaj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
+`admin/dodaj_kategorie`
+(Admin > XXX. Dodaj Kategorie)
+- Wprowadź nazwę kategorii
+- Kliknij "Dodaj"
+
+### [Edytuj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
+(Admin > (Klinij w kategorie))
+- Wprowadź nową nazwę kategorii
+- Kliknij "Edytuj"
+
+### [Usuń Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
+`admin/usun_kategorie/<kat>`
+**❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
+(Admin > (Klinij w kategorie))
+- Kliknij "Usuń kategorie"
+- Potwierdz usunięcie
+
+
+### [Dodaj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
+`admin/dodaj_podkategorie`
+(Admin > Dodaj Podkategorie)
+- Wprowadź nazwę kategorii
+- Kliknij "Dodaj"
+
+### [Edytuj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
+`admin/edytuj_podkategorie/<kat>/<podkat>`
+(Admin > (Klinij w podkategorie))
+- Wprowadź nową nazwę podkategorii
+- Kliknij "Edytuj"
+
+### [Usuń Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
+`admin/usun_podkategorie/<kat>/<podkat>`
+**❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
+(Admin > (Klinij w podkategorie))
+- Kliknij "Usuń podkategorie"
+- Potwierdź usunięcie
+
+
+
+
 ## INDEX
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/f7b77274-fde3-4b4b-868a-182222e50b11)
 
@@ -43,12 +125,3 @@ W panelu kategorii należy kliknąć w interesującą nas podkategorie, by zosta
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/756467dd-0f5e-4582-84ec-af57a51ce989)
 
 
-# Instrukcja
-## Admin > Dodaj Pytanie
-- Przycisk ❌ obok odpowiedzi usuwa odpowiedź (Minimalna ilość odpowiedzi - 2)
-- Przycisk "Dodaj odpowiedź" dodaje pole wprowadzania dla kolejnej odpowiedzi
-- Przycisk "Dalej" zapisuje pytanie wraz z odpowiedziami do bazy danych.
-
-## Admin > Pokaż pytania
-- Strzałka obok pytania przełącza widoczność listy przypisanych mu odpowiedzi 
-- Każde pytanie jest odnośnikiem które przenosi użytkownika na edycje wybranego pytania
