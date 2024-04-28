@@ -5,7 +5,7 @@
 ## Admin 
 
 ### [Dodaj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
-```http
+```curl
 /admin/dodaj_pytanie
 ```
 - Przycisk ❌ obok odpowiedzi usuwa odpowiedź (Minimalna ilość odpowiedzi - 2)
@@ -14,7 +14,7 @@
 
 ### [Edytuj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
 (Admin > Pokaz pytania > (Kliknij na pytanie))
-```http
+```curl
 /admin/edytuj_pytanie/<id>
 ```
 - By edytować pytanie, trzeba kliknąć odnośnik interesującego nas pytania na stronie widoku pytań
@@ -24,7 +24,7 @@
 
 ### [Pokaż pytania](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania)
 (Admin > Pokaż pytania)
-```http
+```curl
 /admin/pokaz_pytania
 ```
 - Strzałka obok pytania przełącza widoczność listy przypisanych mu odpowiedzi 
@@ -32,7 +32,7 @@
 
 ### [Dodaj Warunki](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie--dodaj-warunki)
 (Admin > Pokaż pytania > (Kliknij na pytanie) > Dodaj warunki)
-```http
+```curl
 /admin/dodaj_warunek/<id>
 ```
 Dodawanie warunku odbywa się poprzez wybranie pytania, interesującej nas odpowiedzi, i wybranie typu różne lub równe
@@ -51,7 +51,7 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Dodać warunek 101 = b
 
 ### [Dodaj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
-```http
+```curl
 admin/dodaj_kategorie
 ```
 (Admin > XXX. Dodaj Kategorie)
@@ -59,7 +59,7 @@ admin/dodaj_kategorie
 - Kliknij "Dodaj"
 
 ### [Edytuj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
-```http
+```curl
 admin/edytuj_kategorie/<kat>
 ```
 (Admin > (Klinij w kategorie))
@@ -67,7 +67,7 @@ admin/edytuj_kategorie/<kat>
 - Kliknij "Edytuj"
 
 ### [Usuń Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
-```http
+```curl
 admin/usun_kategorie/<kat>
 ```
 **❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
@@ -77,7 +77,7 @@ admin/usun_kategorie/<kat>
 
 
 ### [Dodaj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
-```http
+```curl
 admin/dodaj_podkategorie
 ```
 (Admin > Dodaj Podkategorie)
@@ -85,7 +85,7 @@ admin/dodaj_podkategorie
 - Kliknij "Dodaj"
 
 ### [Edytuj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
-```http
+```curl
 admin/edytuj_podkategorie/<kat>/<podkat>
 ```
 (Admin > (Klinij w podkategorie))
@@ -93,7 +93,7 @@ admin/edytuj_podkategorie/<kat>/<podkat>
 - Kliknij "Edytuj"
 
 ### [Usuń Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
-```http
+```curl
 admin/usun_podkategorie/<kat>/<podkat>
 ```
 **❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
