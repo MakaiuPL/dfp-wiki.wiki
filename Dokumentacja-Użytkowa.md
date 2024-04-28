@@ -23,7 +23,7 @@
 - Przycisk "Zapisz" zapisuje pytanie wraz z odpowiedziami do bazy danych.
 
 ### [Pokaż pytania](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania)
-(Admin > Pokaż pytania)
+**(Admin > Pokaż pytania)**
 ```curl
 /admin/pokaz_pytania
 ```
@@ -31,7 +31,7 @@
 - Każde pytanie jest odnośnikiem które przenosi użytkownika na edycje wybranego pytania
 
 ### [Dodaj Warunki](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie--dodaj-warunki)
-(Admin > Pokaż pytania > (Kliknij na pytanie) > Dodaj warunki)
+**(Admin > Pokaż pytania > (Kliknij na pytanie) > Dodaj warunki)**
 ```curl
 /admin/dodaj_warunek/<id>
 ```
@@ -51,44 +51,47 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Dodać warunek 101 = b
 
 ### [Dodaj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
+**(Admin > XXX. Dodaj Kategorie)**
 ```curl
 /admin/dodaj_kategorie
 ```
-(Admin > XXX. Dodaj Kategorie)
 - Wprowadź nazwę kategorii
 - Kliknij "Dodaj"
 
 ### [Edytuj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
+**(Admin > (Klinij w kategorie))**
 ```curl
 /admin/edytuj_kategorie/<kat>
 ```
-(Admin > (Klinij w kategorie))
 - Wprowadź nową nazwę kategorii
 - Kliknij "Edytuj"
 
 ### [Usuń Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
+**(Admin > (Klinij w kategorie))**
 ```curl
 /admin/usun_kategorie/<kat>
 ```
-**❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
-(Admin > (Klinij w kategorie))
+> [!CAUTION]
+> Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie
+
 - Kliknij "Usuń kategorie"
 - Potwierdz usunięcie
 
 
 ### [Dodaj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
+**(Admin > Dodaj Podkategorie)**
 ```curl
 /admin/dodaj_podkategorie
 ```
-(Admin > Dodaj Podkategorie)
+
 - Wprowadź nazwę kategorii
 - Kliknij "Dodaj"
 
 ### [Edytuj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
+**(Admin > (Klinij w podkategorie))**
 ```curl
 /admin/edytuj_podkategorie/<kat>/<podkat>
 ```
-(Admin > (Klinij w podkategorie))
 - Wprowadź nową nazwę podkategorii
 - Kliknij "Edytuj"
 
