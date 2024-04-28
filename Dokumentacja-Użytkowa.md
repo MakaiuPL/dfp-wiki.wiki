@@ -40,7 +40,7 @@ W panelu kategorii należy kliknąć w interesującą nas podkategorie, by zosta
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/8e04754a-3eea-4de9-8e35-d2cce1e2edc9)
 
 ## Admin > Dodaj Podkategorie
-<img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/0389536e-1871-499d-a445-955a816e9f8f">
+![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/0389536e-1871-499d-a445-955a816e9f8f)
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/756467dd-0f5e-4582-84ec-af57a51ce989)
 
 
