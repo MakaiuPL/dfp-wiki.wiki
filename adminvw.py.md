@@ -26,7 +26,7 @@ Funkcja:
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
 ## dodaj_pytanie(request)
-### Dodawanie nowego pytania do bazy danych.
+### Dodawanie nowego pytania do bazy danych
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania nowego pytania.
@@ -42,7 +42,7 @@ Funkcja:
 ### Usuwanie pytania z bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do usuwania pytania.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -59,7 +59,7 @@ Funkcja:
 ### Edycja istniejącego pytania w bazie danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do edycji pytania.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -78,7 +78,7 @@ Funkcja:
 ### Dodawanie lub edycja warunku logicznego dla pytania.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania lub edycji warunku dla pytania.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -94,7 +94,7 @@ Funkcja:
 ### Dodawanie nowej kategorii do bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania nowej kategorii.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Funkcja:
 - Obsługuje zapytania metodą POST, sprawdzając, czy podana nazwa kategorii nie jest pusta i czy nie istnieje już kategoria o takiej samej nazwie.
@@ -107,7 +107,7 @@ Funkcja:
 ### Dodawanie nowej podkategorii do bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania nowej podkategorii.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -125,7 +125,7 @@ Funkcja:
 ### Edycja istniejącej podkategorii w bazie danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do edycji podkategorii.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -143,8 +143,7 @@ Funkcja:
 ### Usuwanie istniejącej podkategorii z bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do usuwania podkategorii.
-
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
 - `kat`: Numer kategorii, do której należy usuwana podkategoria.
