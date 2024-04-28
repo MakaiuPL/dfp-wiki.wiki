@@ -59,7 +59,7 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Kliknij "Dodaj"
 
 ### [Edytuj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
-**(Admin > (Klinij w kategorie))**
+**(Admin > (Kliknij w kategorie))**
 ```curl
 /admin/edytuj_kategorie/<kat>
 ```
@@ -67,12 +67,12 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Kliknij "Edytuj"
 
 ### [Usuń Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
-**(Admin > (Klinij w kategorie))**
+**(Admin > (Kliknij w kategorie))**
 ```curl
 /admin/usun_kategorie/<kat>
 ```
 > [!CAUTION]
-> Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie
+> **Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
 
 - Kliknij "Usuń kategorie"
 - Potwierdz usunięcie
@@ -88,7 +88,7 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Kliknij "Dodaj"
 
 ### [Edytuj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
-**(Admin > (Klinij w podkategorie))**
+**(Admin > (Kliknij w podkategorie))**
 ```curl
 /admin/edytuj_podkategorie/<kat>/<podkat>
 ```
@@ -96,7 +96,7 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Kliknij "Edytuj"
 
 ### [Usuń Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
-**(Admin > (Klinij w podkategorie))**
+**(Admin > (Kliknij w podkategorie))**
 ```curl
 /admin/usun_podkategorie/<kat>/<podkat>
 ```
