@@ -8,24 +8,24 @@
 #### Path Tree
 ```
 .
-└── DFP-PROJECT/
+└── django-dfp/
     ├── core/
     │   ├── core
     │   ├── dfp
-    │   ├── requirements.txt
-    │   └── ...
-    └── env
+    │   └── manage.py
+    └── requirements.txt
 ```
-#### Create virtual enviroment
+#### Create virtual environment
+(inside django-dfp)
 ```bash
 python -m venv env
 ```
-#### Go to virtual enviroment
+#### Go to virtual environment
 
 ```bash
 cd env
 ```
-#### Activate virtual enviroment
+#### Activate virtual environment
 ##### Windows
 ```bash
 ./Scripts/Activate.bat
@@ -37,14 +37,16 @@ cd env
 
 ### Install Dependencies
 ```bash
+cd core
 pip install -r requirements.txt
 ```
 or
 ```bash
+cd core
 python -m pip install -r requirements.txt
 ```
 
-### Run project in development enviroment
+### Run project in development environment
 ```bash
 cd core
 
