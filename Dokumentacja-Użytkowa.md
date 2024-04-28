@@ -132,7 +132,8 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/eba8888c-5699-4efa-afcc-00e16d6e372f)
 
 ### Admin > Edytor 
-![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/e047ccde-14ee-4823-b15e-f90f9c0d902e)
+![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/08f7c6c4-1022-47ee-b869-8a903b087897)
+
 
 ### Admin > Edytuj Kategorie
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/7181fcce-2cf5-42b4-a768-2106dbc5668e)
