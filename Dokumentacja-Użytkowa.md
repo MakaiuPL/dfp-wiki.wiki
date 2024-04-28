@@ -15,13 +15,12 @@
 ## Admin > Pokaż pytania
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/30f598fc-1e3b-4278-95df-edaa0c8ea36f)
 
-## Admin > Pokaż pytania >Edytuj pytanie
+## Admin > Pokaż pytania > Edytuj pytanie
 <img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/215dacaf-dc1b-46b3-bb3b-5e82feafa7e8">
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/0ce44c67-c500-4b73-94e7-338b82dc07ce)
 
 ## Admin > Pokaż pytania > Edytuj pytanie > Dodaj Warunki
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/eba8888c-5699-4efa-afcc-00e16d6e372f)
-
 
 ## Admin > Edytor 
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/e047ccde-14ee-4823-b15e-f90f9c0d902e)
@@ -39,6 +38,7 @@ W panelu kategorii należy kliknąć w interesującą nas podkategorie, by zosta
 ## Admin > Dodaj Kategorie
 <img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/7fac3663-f472-48c6-8491-e4337731b480">
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/8e04754a-3eea-4de9-8e35-d2cce1e2edc9)
+
 ## Admin > Dodaj Podkategorie
 <img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/0389536e-1871-499d-a445-955a816e9f8f">
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/756467dd-0f5e-4582-84ec-af57a51ce989)
