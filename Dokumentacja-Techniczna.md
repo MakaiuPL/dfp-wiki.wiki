@@ -1,36 +1,36 @@
 # adminvw.py
 ## Dekoratory
-#### @login_required
+### @login_required
 
-###### Opis:
+#### Opis:
 `@login_required` jest dekoratorem funkcji w Django, który sprawdza, czy użytkownik jest zalogowany przed wywołaniem funkcji widoku. Jeśli użytkownik nie jest zalogowany, zostanie przekierowany na stronę logowania.
 
-#### @su_required
+### @su_required
 
-###### Opis:
+#### Opis:
 `@su_required` jest dekoratorem funkcji w Django, który sprawdza, czy użytkownik ma uprawnienia superusera. Jeśli nie posiada uprawnień jest przekierowany na strone admina (która wymaga zalogowania zanim się pokaże).
 
 
 ## Funkcje widoków
 
-#### `admin(request)`
-###### Widok panelu administracyjnego.
+### `admin(request)`
+#### Widok panelu administracyjnego.
 
 Podział kodu:
 - Funkcja widoku panelu administracyjnego wymaga, aby użytkownik był zalogowany, dlatego jest ozdobiona dekoratorem @login_required.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Funkcja:
 - Tworzy kontekst dla szablonu HTML zawierający listę kategorii i odpowiadających im podkategorii.
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
-#### dodaj_pytanie(request)
-###### Dodawanie nowego pytania do bazy danych
+### dodaj_pytanie(request)
+#### Dodawanie nowego pytania do bazy danych
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania nowego pytania.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania nowego pytania.
 
 Funkcja:
 - Obsługuje zapytania metodą POST, sprawdzając, czy przekazano treść pytania.
@@ -39,11 +39,11 @@ Funkcja:
 - Wyświetla odpowiednie komunikaty informujące o powodzeniu lub błędzie operacji.
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
-#### usun_pytanie(request, id)
-###### Usuwanie pytania z bazy danych.
+### usun_pytanie(request, id)
+#### Usuwanie pytania z bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -56,11 +56,11 @@ Funkcja:
 - Przekierowuje użytkownika na stronę wyświetlającą pytania.
 
 
-#### edytuj_pytanie(request, id)
-###### Edycja istniejącego pytania w bazie danych.
+### edytuj_pytanie(request, id)
+#### Edycja istniejącego pytania w bazie danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -75,11 +75,11 @@ Funkcja:
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
 
-#### dodaj_warunek(request, id)
-###### Dodawanie lub edycja warunku logicznego dla pytania.
+### dodaj_warunek(request, id)
+#### Dodawanie lub edycja warunku logicznego dla pytania.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -91,11 +91,11 @@ Funkcja:
 - Renderuje szablon HTML zawierający formularz dodawania lub edycji warunku i zwraca go jako odpowiedź HTTP.
 
 
-#### dodaj_kategorie(request)
-###### Dodawanie nowej kategorii do bazy danych.
+### dodaj_kategorie(request)
+#### Dodawanie nowej kategorii do bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Funkcja:
 - Obsługuje zapytania metodą POST, sprawdzając, czy podana nazwa kategorii nie jest pusta i czy nie istnieje już kategoria o takiej samej nazwie.
@@ -104,11 +104,11 @@ Funkcja:
 - Wyświetla odpowiednie komunikaty informujące o powodzeniu lub błędzie operacji.
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
-#### dodaj_podkategorie(request, id)
-###### Dodawanie nowej podkategorii do bazy danych.
+### dodaj_podkategorie(request, id)
+#### Dodawanie nowej podkategorii do bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -122,11 +122,11 @@ Funkcja:
 - Wyświetla odpowiednie komunikaty informujące o powodzeniu lub błędzie operacji.
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
-#### edytuj_podkategorie(request, kat, podkat)
-###### Edycja istniejącej podkategorii w bazie danych.
+### edytuj_podkategorie(request, kat, podkat)
+#### Edycja istniejącej podkategorii w bazie danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -140,11 +140,11 @@ Funkcja:
 - Wyświetla odpowiednie komunikaty informujące o powodzeniu lub błędzie operacji.
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
-#### usun_podkategorie(request, kat, podkat)
-###### Usuwanie istniejącej podkategorii z bazy danych.
+### usun_podkategorie(request, kat, podkat)
+#### Usuwanie istniejącej podkategorii z bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -158,11 +158,11 @@ Funkcja:
 - Przekierowuje użytkownika na stronę panelu administracyjnego.
 
 
-#### usun_kategorie(request, id)
-###### Usuwanie istniejącej kategorii z bazy danych.
+### usun_kategorie(request, id)
+#### Usuwanie istniejącej kategorii z bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -174,11 +174,11 @@ Funkcja:
 - Wyświetla odpowiedni komunikat potwierdzający usunięcie kategorii.
 - Przekierowuje użytkownika na stronę panelu administracyjnego.
 
-#### edytuj_kategorie(request, id)
-###### Edycja istniejącej kategorii w bazie danych.
+### edytuj_kategorie(request, id)
+#### Edycja istniejącej kategorii w bazie danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -191,11 +191,11 @@ Funkcja:
 - Wyświetla odpowiednie komunikaty informujące o powodzeniu lub błędzie operacji.
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
-#### pokaz_pytania(request)
-###### Wyświetlanie wszystkich pytań z odpowiedziami.
+### pokaz_pytania(request)
+#### Wyświetlanie wszystkich pytań z odpowiedziami.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -206,11 +206,11 @@ Funkcja:
 - Renderuje szablon HTML zawierający wszystkie pytania wraz z odpowiedziami i zwraca go jako odpowiedź HTTP.
 
 
-#### edytor(request)
-###### Obsługa edytora tekstu w panelu administracyjnym.
+### edytor(request)
+#### Obsługa edytora tekstu w panelu administracyjnym.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py##login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -221,3 +221,46 @@ Funkcja:
 - Obsługuje zapytania metodą POST, aktualizując treść obiektów `Tekst` na podstawie przesłanych danych formularza.
 - Jeśli dane formularza zostały przesłane, usuwa wszystkie obiekty `Tekst` z bazy danych i tworzy nowe na podstawie przesłanych danych.
 - Renderuje szablon HTML zawierający edytor tekstu i zwraca go jako odpowiedź HTTP.
+
+
+# quiz.py
+## Plik `quiz.py` zawiera widoki dotyczące wyświetlania formularza.
+
+### weryfikacja_nip(nip, rq)
+#### Funkcja sprawdzająca poprawność numeru identyfikacji podatkowej (NIP).
+
+Podział kodu:
+- Sprawdza czy użytkownik nie musi podać numeru NIP na podstawie odpowiedzi w sesji.
+- Sprawdza czy podany numer NIP ma poprawny format (10 cyfr).
+- Oblicza sumę kontrolną NIP przy użyciu wag.
+- Sprawdza czy suma kontrolna zgadza się z ostatnią cyfrą NIP.
+- Zwraca True, jeśli numer NIP jest poprawny, w przeciwnym razie False.
+
+
+### pytaniaws(request)
+#### Usuwa ostatnią odpowiedź użytkownika z sesji i przekierowuje na stronę pytania.
+
+Podział kodu:
+- Funkcja iteruje przez klucze sesji użytkownika (odpowiedzi) w odwrotnej kolejności.
+- Jeśli wartość odpowiedzi dla klucza jest '0', usuwa ten klucz z sesji.
+- Jeśli nie, usuwa ten klucz i przerywa iterację.
+- Następnie funkcja ustawia klucz 'nr_pytania_form' w sesji użytkownika na klucz ostatniej nieusuniętej odpowiedzi lub 0, jeśli sesja użytkownika jest pusta.
+- Ostatecznie funkcja przekierowuje użytkownika na stronę 'pytania'.
+
+### pytania(request)
+#### Widok obsługujący pytania w ankiecie.
+
+Podział kodu:
+- Sprawdza, czy użytkownik wysłał formularz metodą POST.
+    - Jeśli odpowiedź na pytanie jest "normalna", zapisuje odpowiedź w sesji.
+    - Jeśli odpowiedź na pytanie wymaga numeru identyfikacji podatkowej (NIP), sprawdza jego poprawność za pomocą funkcji `weryfikacja_nip()` i zapisuje go w sesji.
+    - W przypadku niepoprawnego NIP-a, wyświetla błąd.
+- Pobiera numer pytania z sesji i wyszukuje odpowiednie pytanie i odpowiedzi w bazie danych.
+- Sprawdza warunki logiczne dla danego pytania.
+- Jeśli warunki nie są spełnione, przekierowuje użytkownika do kolejnego pytania spełniającego warunki.
+- Tworzy kontekst dla szablonu HTML zawierający numer pytania, treść pytania i dostępne odpowiedzi.
+- Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
+
+### def wynik(request)
+####  uzupelnienie
+
