@@ -1,4 +1,4 @@
-# Witaj na dokumentacji dfp!
+# Witaj na dokumentacji DFP!
 ## Modyfikacja widoków
 Widoki odpowiadające:
 - panel admina `adminvw.py`
