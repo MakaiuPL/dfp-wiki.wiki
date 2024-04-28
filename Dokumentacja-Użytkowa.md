@@ -1,8 +1,8 @@
-# INDEX
- 
-![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/f7b77274-fde3-4b4b-868a-182222e50b11)
 
 # Zrzuty ekranu poszczególnych akcji
+## INDEX
+![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/f7b77274-fde3-4b4b-868a-182222e50b11)
+
 ## Logowanie
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/c42c5779-775c-446d-b813-592a79f381b9)
 
@@ -16,7 +16,7 @@
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/30f598fc-1e3b-4278-95df-edaa0c8ea36f)
 
 ## Admin > Pokaż pytania > Edytuj pytanie
-<img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/215dacaf-dc1b-46b3-bb3b-5e82feafa7e8">
+![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/215dacaf-dc1b-46b3-bb3b-5e82feafa7e8)
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/0ce44c67-c500-4b73-94e7-338b82dc07ce)
 
 ## Admin > Pokaż pytania > Edytuj pytanie > Dodaj Warunki
@@ -26,7 +26,6 @@
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/e047ccde-14ee-4823-b15e-f90f9c0d902e)
 
 ## Admin > Edytuj Kategorie
-W panelu kategorii należy kliknąć w interesującą nas kategorie, by zostać przekierowanym na edycje danej kategorii
 <img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/7181fcce-2cf5-42b4-a768-2106dbc5668e">
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/60a8ea81-bdfb-4b5b-8f11-2b86ba9741ba)
 
@@ -44,4 +43,12 @@ W panelu kategorii należy kliknąć w interesującą nas podkategorie, by zosta
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/756467dd-0f5e-4582-84ec-af57a51ce989)
 
 
+# Instrukcja
+## Admin > Dodaj Pytanie
+- Przycisk ❌ obok odpowiedzi usuwa odpowiedź (Minimalna ilość odpowiedzi - 2)
+- Przycisk "Dodaj odpowiedź" dodaje pole wprowadzania dla kolejnej odpowiedzi
+- Przycisk "Dalej" zapisuje pytanie wraz z odpowiedziami do bazy danych.
 
+## Admin > Pokaż pytania
+- Strzałka obok pytania przełącza widoczność listy przypisanych mu odpowiedzi 
+- Każde pytanie jest odnośnikiem które przenosi użytkownika na edycje wybranego pytania
