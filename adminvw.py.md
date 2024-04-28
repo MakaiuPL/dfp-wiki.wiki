@@ -12,7 +12,7 @@
 
 # Funkcje widoków
 
-## admin(request)
+## `admin(request)`
 ### Widok panelu administracyjnego.
 
 Podział kodu:
