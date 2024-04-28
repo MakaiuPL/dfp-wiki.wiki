@@ -68,11 +68,12 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 
 ### [Usuń Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
 **(Admin > (Kliknij w kategorie))**
+
+> [!CAUTION]
+> **Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
 ```curl
 /admin/usun_kategorie/<kat>
 ```
-> [!CAUTION]
-> **Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
 
 - Kliknij "Usuń kategorie"
 - Potwierdz usunięcie
