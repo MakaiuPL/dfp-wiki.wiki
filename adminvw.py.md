@@ -11,7 +11,7 @@ Podział kodu:
 - Funkcja widoku panelu administracyjnego wymaga, aby użytkownik był zalogowany, dlatego jest ozdobiona dekoratorem @login_required.
 
 Dekorator:
-- [`@login_required`](login_required)
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Funkcja:
 - Tworzy kontekst dla szablonu HTML zawierający listę kategorii i odpowiadających im podkategorii.
