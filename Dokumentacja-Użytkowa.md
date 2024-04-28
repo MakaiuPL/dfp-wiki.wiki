@@ -13,7 +13,7 @@
 - Przycisk "Dalej" zapisuje pytanie wraz z odpowiedziami do bazy danych.
 
 ### [Edytuj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
-(Admin > Pokaz pytania > (Kliknij na pytanie))
+**(Admin > Pokaz pytania > (Kliknij na pytanie))**
 ```curl
 /admin/edytuj_pytanie/<id>
 ```
@@ -52,7 +52,7 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 
 ### [Dodaj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
 ```curl
-admin/dodaj_kategorie
+/admin/dodaj_kategorie
 ```
 (Admin > XXX. Dodaj Kategorie)
 - Wprowadź nazwę kategorii
@@ -60,7 +60,7 @@ admin/dodaj_kategorie
 
 ### [Edytuj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
 ```curl
-admin/edytuj_kategorie/<kat>
+/admin/edytuj_kategorie/<kat>
 ```
 (Admin > (Klinij w kategorie))
 - Wprowadź nową nazwę kategorii
@@ -68,7 +68,7 @@ admin/edytuj_kategorie/<kat>
 
 ### [Usuń Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
 ```curl
-admin/usun_kategorie/<kat>
+/admin/usun_kategorie/<kat>
 ```
 **❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
 (Admin > (Klinij w kategorie))
@@ -78,7 +78,7 @@ admin/usun_kategorie/<kat>
 
 ### [Dodaj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
 ```curl
-admin/dodaj_podkategorie
+/admin/dodaj_podkategorie
 ```
 (Admin > Dodaj Podkategorie)
 - Wprowadź nazwę kategorii
@@ -86,18 +86,19 @@ admin/dodaj_podkategorie
 
 ### [Edytuj Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
 ```curl
-admin/edytuj_podkategorie/<kat>/<podkat>
+/admin/edytuj_podkategorie/<kat>/<podkat>
 ```
 (Admin > (Klinij w podkategorie))
 - Wprowadź nową nazwę podkategorii
 - Kliknij "Edytuj"
 
 ### [Usuń Podkategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-podkategorie)
+**(Admin > (Klinij w podkategorie))**
 ```curl
-admin/usun_podkategorie/<kat>/<podkat>
+/admin/usun_podkategorie/<kat>/<podkat>
 ```
 **❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
-(Admin > (Klinij w podkategorie))
+
 - Kliknij "Usuń podkategorie"
 - Potwierdź usunięcie
 
@@ -130,16 +131,15 @@ admin/usun_podkategorie/<kat>/<podkat>
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/e047ccde-14ee-4823-b15e-f90f9c0d902e)
 
 ## Admin > Edytuj Kategorie
-<img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/7181fcce-2cf5-42b4-a768-2106dbc5668e">
+![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/7181fcce-2cf5-42b4-a768-2106dbc5668e)
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/60a8ea81-bdfb-4b5b-8f11-2b86ba9741ba)
 
 ## Admin > Edytuj Podkategorie
-W panelu kategorii należy kliknąć w interesującą nas podkategorie, by zostać przekierowanym na edycje danej podkategorii
-<img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/1c8a42cc-2077-4b5d-a41e-390b237ccfad">
+![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/1c8a42cc-2077-4b5d-a41e-390b237ccfad)
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/953e2d27-5997-4ca5-a2ef-107ca22c4b1e)
 
 ## Admin > Dodaj Kategorie
-<img width="1920" alt="image" src="https://github.com/MakaiuPL/dfp-wiki/assets/75569480/7fac3663-f472-48c6-8491-e4337731b480">
+![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/7fac3663-f472-48c6-8491-e4337731b480)
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/8e04754a-3eea-4de9-8e35-d2cce1e2edc9)
 
 ## Admin > Dodaj Podkategorie
