@@ -2,19 +2,19 @@
 ## Dekoratory
 ### @login_required
 
-#### Opis:
+Opis:
 `@login_required` jest dekoratorem funkcji w Django, który sprawdza, czy użytkownik jest zalogowany przed wywołaniem funkcji widoku. Jeśli użytkownik nie jest zalogowany, zostanie przekierowany na stronę logowania.
 
 ### @su_required
 
-#### Opis:
+Opis:
 `@su_required` jest dekoratorem funkcji w Django, który sprawdza, czy użytkownik ma uprawnienia superusera. Jeśli nie posiada uprawnień jest przekierowany na strone admina (która wymaga zalogowania zanim się pokaże).
 
 
 ## Funkcje widoków
 
 ### `admin(request)`
-#### Widok panelu administracyjnego.
+Widok panelu administracyjnego.
 
 Podział kodu:
 - Funkcja widoku panelu administracyjnego wymaga, aby użytkownik był zalogowany, dlatego jest ozdobiona dekoratorem @login_required.
@@ -27,7 +27,7 @@ Funkcja:
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
 ### dodaj_pytanie(request)
-#### Dodawanie nowego pytania do bazy danych
+Dodawanie nowego pytania do bazy danych
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania nowego pytania.
@@ -40,7 +40,7 @@ Funkcja:
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
 ### usun_pytanie(request, id)
-#### Usuwanie pytania z bazy danych.
+Usuwanie pytania z bazy danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -57,7 +57,7 @@ Funkcja:
 
 
 ### edytuj_pytanie(request, id)
-#### Edycja istniejącego pytania w bazie danych.
+Edycja istniejącego pytania w bazie danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -76,7 +76,7 @@ Funkcja:
 
 
 ### dodaj_warunek(request, id)
-#### Dodawanie lub edycja warunku logicznego dla pytania.
+Dodawanie lub edycja warunku logicznego dla pytania.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -92,7 +92,7 @@ Funkcja:
 
 
 ### dodaj_kategorie(request)
-#### Dodawanie nowej kategorii do bazy danych.
+Dodawanie nowej kategorii do bazy danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -105,7 +105,7 @@ Funkcja:
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
 ### dodaj_podkategorie(request, id)
-#### Dodawanie nowej podkategorii do bazy danych.
+Dodawanie nowej podkategorii do bazy danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -123,7 +123,7 @@ Funkcja:
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
 ### edytuj_podkategorie(request, kat, podkat)
-#### Edycja istniejącej podkategorii w bazie danych.
+Edycja istniejącej podkategorii w bazie danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -141,7 +141,7 @@ Funkcja:
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
 ### usun_podkategorie(request, kat, podkat)
-#### Usuwanie istniejącej podkategorii z bazy danych.
+Usuwanie istniejącej podkategorii z bazy danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -159,7 +159,7 @@ Funkcja:
 
 
 ### usun_kategorie(request, id)
-#### Usuwanie istniejącej kategorii z bazy danych.
+Usuwanie istniejącej kategorii z bazy danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -175,7 +175,7 @@ Funkcja:
 - Przekierowuje użytkownika na stronę panelu administracyjnego.
 
 ### edytuj_kategorie(request, id)
-#### Edycja istniejącej kategorii w bazie danych.
+Edycja istniejącej kategorii w bazie danych.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -192,7 +192,7 @@ Funkcja:
 - Renderuje szablon HTML i zwraca go jako odpowiedź HTTP.
 
 ### pokaz_pytania(request)
-#### Wyświetlanie wszystkich pytań z odpowiedziami.
+Wyświetlanie wszystkich pytań z odpowiedziami.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -207,7 +207,7 @@ Funkcja:
 
 
 ### edytor(request)
-#### Obsługa edytora tekstu w panelu administracyjnym.
+Obsługa edytora tekstu w panelu administracyjnym.
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
@@ -227,7 +227,7 @@ Funkcja:
 ## Plik `quiz.py` zawiera widoki dotyczące wyświetlania formularza.
 
 ### weryfikacja_nip(nip, rq)
-#### Funkcja sprawdzająca poprawność numeru identyfikacji podatkowej (NIP).
+Funkcja sprawdzająca poprawność numeru identyfikacji podatkowej (NIP).
 
 Podział kodu:
 - Sprawdza czy użytkownik nie musi podać numeru NIP na podstawie odpowiedzi w sesji.
@@ -238,7 +238,7 @@ Podział kodu:
 
 
 ### pytaniaws(request)
-#### Usuwa ostatnią odpowiedź użytkownika z sesji i przekierowuje na stronę pytania.
+Usuwa ostatnią odpowiedź użytkownika z sesji i przekierowuje na stronę pytania.
 
 Podział kodu:
 - Funkcja iteruje przez klucze sesji użytkownika (odpowiedzi) w odwrotnej kolejności.
@@ -248,7 +248,7 @@ Podział kodu:
 - Ostatecznie funkcja przekierowuje użytkownika na stronę 'pytania'.
 
 ### pytania(request)
-#### Widok obsługujący pytania w ankiecie.
+Widok obsługujący pytania w ankiecie.
 
 Podział kodu:
 - Sprawdza, czy użytkownik wysłał formularz metodą POST.
@@ -262,5 +262,5 @@ Podział kodu:
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
 ### def wynik(request)
-####  uzupelnienie
+ uzupelnienie
 
