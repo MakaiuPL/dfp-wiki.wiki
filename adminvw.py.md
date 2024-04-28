@@ -74,36 +74,21 @@ Funkcja:
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
 
-@login_required
-def dodaj_warunek(request, id):
-    pytanie = get_object_or_404(Pytania, nrpytania=id)
-    if request.method == 'POST':
-        warunek = request.POST['warunkipy']
-        if pytanie.logika is not None:
-            pytanie.logika = warunek
-            pytanie.save()
-            messages.success(request, 'Warunek edytowany poprawnie!')
-        else:
-            pytanie.logika = warunek
-            pytanie.save()
-            messages.success(request, 'Warunek dodany poprawnie!')
-        return redirect('dodaj_warunek', id=id)
-    template = loader.get_template('./admin/dodaj_warunek.html')
-    if pytanie.logika is not None:
-        warunek = pytanie.logika
-    else:
-        warunek = ""
-    pytania = Pytania.objects.all().order_by('nrpytania')
-    odpowiedzi_dict = {}
-    for pytanie in pytania:
-        odpowiedzi_dict[pytanie] = Odpowiedzi.objects.filter(pytanie=pytanie)
-    
-    context = {
-        "odpowiedzi_dict": odpowiedzi_dict,
-        "pytanie": pytanie,
-        "warunek": warunek,
-    }
-    return HttpResponse(template.render(context, request))
+## dodaj_warunek(request, id)
+### Dodawanie lub edycja warunku logicznego dla pytania.
+
+Dekorator:
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do dodawania lub edycji warunku dla pytania.
+
+Argumenty:
+- `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
+- `id`: Numer pytania, do którego ma zostać dodany lub edytowany warunek.
+
+Funkcja:
+- Pobiera pytanie z bazy danych na podstawie przekazanego numeru.
+- Obsługuje zapytania metodą POST, sprawdzając, czy przesłany warunek istnieje już dla pytania. W zależności od tego, czy warunek istnieje, edytuje istniejący warunek lub dodaje nowy.
+- Renderuje szablon HTML zawierający formularz dodawania lub edycji warunku i zwraca go jako odpowiedź HTTP.
+
 
 ## dodaj_kategorie(request)
 ### Dodawanie nowej kategorii do bazy danych.
