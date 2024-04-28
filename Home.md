@@ -1,8 +1,8 @@
 # Witaj na dokumentacji DFP!
  
-[Instalacja](https://github.com/MakaiuPL/dfp-wiki/wiki/Instalacja)
-[Dokumentacja techniczna](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-Techniczna)
-[Dokumentacja uzytkowa](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa)
+- [Instalacja](https://github.com/MakaiuPL/dfp-wiki/wiki/Instalacja)
+- [Dokumentacja techniczna](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-Techniczna)
+- [Dokumentacja uzytkowa](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa)
 
 # Struktura folderów i plików
 ```
