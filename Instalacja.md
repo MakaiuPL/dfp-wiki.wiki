@@ -1,4 +1,4 @@
-# Dynaminczny Formularz Przedsiębiorcy (DFP)
+# Dynamiczny Formularz Przedsiębiorcy (DFP)
 
 ## Install 
 ### Requirements:
