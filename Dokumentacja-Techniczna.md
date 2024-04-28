@@ -261,6 +261,59 @@ Podział kodu:
 - Tworzy kontekst dla szablonu HTML zawierający numer pytania, treść pytania i dostępne odpowiedzi.
 - Renderuje szablon HTML z odpowiednimi danymi kontekstowymi i zwraca go jako odpowiedź HTTP.
 
-### def wynik(request)
- uzupelnienie
+## Sprawdz_Warunek(request, warunek)
+Funkcja sprawdzająca warunek logiczny.
+
+Argumenty:
+- `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
+- `warunek`: Warunek logiczny do sprawdzenia.
+
+Funkcja:
+- Dzieli przekazany warunek na składniki: numer pytania, wartość oraz operator logiczny.
+- Sprawdza, czy warunek jest spełniony, porównując wartość pytania z przekazaną wartością z sesji użytkownika.
+- Zwraca `True`, jeśli warunek jest spełniony, w przeciwnym razie `False`.
+
+## analiza_warunkow(request, logika)
+Funkcja analizująca warunki logiczne.
+
+Argumenty:
+- `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
+- `logika`: Ciąg znaków zawierający warunki logiczne do analizy.
+
+Funkcja:
+- Dzieli przekazaną logikę na zestawy warunków logicznych, które są oddzielone operatorem logicznym "OR".
+- Dla każdego zestawu sprawdza, czy wszystkie warunki są spełnione, wykorzystując funkcję `Sprawdz_Warunek`.
+- Zwraca tekst z drugiej części logiki (po operatorze "}") dla pierwszego zestawu, dla którego wszystkie warunki są spełnione. W przypadku braku spełnionych warunków zwraca specjalny znacznik "𒍼".
+
+## analiza_Text(request, text)
+Funkcja analizująca tekst z uwzględnieniem warunków logicznych.
+
+Argumenty:
+- `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
+- `text`: Tekst do analizy zawierający warunki logiczne w formie `{warunek} tekst`.
+
+Funkcja:
+- Analizuje tekst, wyodrębniając warunki logiczne i sprawdzając ich spełnienie za pomocą funkcji `analiza_warunkow`.
+- Zwraca przetworzony tekst, w którym warunki logiczne są zastępowane odpowiednim tekstem na podstawie spełnienia warunków.
+
+## analiza(request)
+Funkcja testowa.
+
+Argumenty:
+- `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
+
+Funkcja:
+- Wykonuje testowy przypadek dla analizy tekstu.
+
+## wynik(request)
+Widok generujący wynik analizy tekstu z uwzględnieniem warunków logicznych.
+
+Argumenty:
+- `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
+
+Funkcja:
+- Pobiera teksty z bazy danych.
+- Analizuje każdy tekst za pomocą funkcji `analiza_Text`.
+- Renderuje szablon HTML zawierający przetworzone teksty i zwraca go jako odpowiedź HTTP.
+
 
