@@ -1,32 +1,32 @@
 
-# Zrzuty ekranu poszczególnych akcji
+
 
 # Instrukcja
 ## Admin 
 
 ### [Dodaj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
-`/admin/dodaj_pytanie`
+```/admin/dodaj_pytanie```
 - Przycisk ❌ obok odpowiedzi usuwa odpowiedź (Minimalna ilość odpowiedzi - 2)
 - Przycisk "Dodaj odpowiedź" dodaje pole wprowadzania dla kolejnej odpowiedzi
 - Przycisk "Dalej" zapisuje pytanie wraz z odpowiedziami do bazy danych.
 
 ### [Edytuj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
 (Admin > Pokaz pytania > (Kliknij na pytanie))
-`/admin/edytuj_pytanie/<id>`
+```/admin/edytuj_pytanie/<id>```
 - By edytować pytanie, trzeba kliknąć odnośnik interesującego nas pytania na stronie widoku pytań
 - Przycisk ❌ obok odpowiedzi usuwa odpowiedź (Minimalna ilość odpowiedzi - 2)
 - Przycisk "Dodaj warunki" przenosi użytkownika na stronę zarządzania warunkami.
 - Przycisk "Zapisz" zapisuje pytanie wraz z odpowiedziami do bazy danych.
 
-## [Pokaż pytania](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania)
+### [Pokaż pytania](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania)
 (Admin > Pokaż pytania)
-`/admin/pokaz_pytania`
+```/admin/pokaz_pytania```
 - Strzałka obok pytania przełącza widoczność listy przypisanych mu odpowiedzi 
 - Każde pytanie jest odnośnikiem które przenosi użytkownika na edycje wybranego pytania
 
 ### [Dodaj Warunki](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie--dodaj-warunki)
 (Admin > Pokaż pytania > (Kliknij na pytanie) > Dodaj warunki)
-`/admin/dodaj_warunek/<id>`
+```/admin/dodaj_warunek/<id>```
 Dodawanie warunku odbywa się poprzez wybranie pytania, interesującej nas odpowiedzi, i wybranie typu różne lub równe
 - Przycisk "Dodaj warunek" dodaje warunek do listy poniżej z wczesniej wypełnionych danych.
 - Przyciski ⬆️ ⬇️ ❌ zarządzają danym warunkiem
@@ -35,6 +35,7 @@ Dodawanie warunku odbywa się poprzez wybranie pytania, interesującej nas odpow
   - ❌ Usuwa warunek
 - Przycisk "Dodaj OR" dodaje warunek 
 - Przycisk "Dodaj" wysyła wszystkie ustawione warunku do bazy danych.
+
 Każdy warunek nie mający pomiędzy OR jest traktowany jako zestaw warunków który musi być spełniony w całości
 Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Dodać warunek 101 = a
@@ -42,18 +43,19 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 - Dodać warunek 101 = b
 
 ### [Dodaj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--dodaj-kategorie)
-`admin/dodaj_kategorie`
+```admin/dodaj_kategorie```
 (Admin > XXX. Dodaj Kategorie)
 - Wprowadź nazwę kategorii
 - Kliknij "Dodaj"
 
 ### [Edytuj Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
+```admin/edytuj_kategorie/<kat>```
 (Admin > (Klinij w kategorie))
 - Wprowadź nową nazwę kategorii
 - Kliknij "Edytuj"
 
 ### [Usuń Kategorie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--edytuj-kategorie)
-`admin/usun_kategorie/<kat>`
+```admin/usun_kategorie/<kat>```
 **❗Wysłanie zapytania (otwarcie tego linku) natychmiastowo usuwa podkategorie bez prośby o potwierdzenie**
 (Admin > (Klinij w kategorie))
 - Kliknij "Usuń kategorie"
@@ -81,7 +83,7 @@ Chcąc wstawić warunek np. 101 = a or 101 = b należy:
 
 
 
-
+# Zrzuty ekranu poszczególnych akcji
 ## INDEX
 ![image](https://github.com/MakaiuPL/dfp-wiki/assets/75569480/f7b77274-fde3-4b4b-868a-182222e50b11)
 
