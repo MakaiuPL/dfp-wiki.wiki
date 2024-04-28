@@ -144,6 +144,7 @@ Funkcja:
 
 Dekorator:
 - [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
+
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
 - `kat`: Numer kategorii, do której należy usuwana podkategoria.
@@ -160,7 +161,7 @@ Funkcja:
 ### Usuwanie istniejącej kategorii z bazy danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do usuwania kategorii.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -176,7 +177,7 @@ Funkcja:
 ### Edycja istniejącej kategorii w bazie danych.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do edycji kategorii.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -193,7 +194,7 @@ Funkcja:
 ### Wyświetlanie wszystkich pytań z odpowiedziami.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do wyświetlania pytań z odpowiedziami.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
@@ -208,7 +209,7 @@ Funkcja:
 ### Obsługa edytora tekstu w panelu administracyjnym.
 
 Dekorator:
-- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required): Funkcja widoku wymaga, aby użytkownik był zalogowany, aby uzyskać dostęp do edytora tekstu.
+- [`@login_required`](https://github.com/MakaiuPL/dfp-wiki/wiki/adminvw.py#login_required)
 
 Argumenty:
 - `request`: Obiekt HttpRequest zawierający informacje o żądaniu HTTP.
