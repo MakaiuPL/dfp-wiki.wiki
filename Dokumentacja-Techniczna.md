@@ -1,3 +1,4 @@
+# adminvw.py
 ## Dekoratory
 #### @login_required
 
