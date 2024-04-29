@@ -1,5 +1,6 @@
 # adminvw.py
 ## Dekoratory
+Funkcje znajdują się w decorators.py
 ### @login_required
 
 Opis:
