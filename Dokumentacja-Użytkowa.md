@@ -2,6 +2,18 @@
 
 
 # Instrukcja
+
+## Formularz DFP
+```curl
+/ (brak)
+```
+- Nacisnij "Rozpocznij ankiete"
+- Wybierz pasujące odpowiedzi
+- Zapoznaj się z wynikiem poradnika.
+
+
+
+
 ## Admin 
 
 ### [Dodaj pytanie](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-U%C5%BCytkowa#admin--poka%C5%BC-pytania--edytuj-pytanie)
