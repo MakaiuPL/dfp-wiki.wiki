@@ -45,6 +45,9 @@ or
 cd core
 python -m pip install -r requirements.txt
 ```
+# Configure database
+In settings.py edit [DATABASE variable](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-Techniczna#baza-danych-oraz-po%C5%82%C4%85czenie)
+
 
 ### Run project in development environment
 ```bash
