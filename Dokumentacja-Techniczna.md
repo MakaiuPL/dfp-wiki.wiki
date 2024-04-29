@@ -12,6 +12,7 @@ Uzupełnij dane:
 - `<PASSWORD>`
 - `<IP>`
 
+Zaczyna się od linijki 77
 ```py
 DATABASES = {
     "default": {
