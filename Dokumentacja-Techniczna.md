@@ -1,8 +1,15 @@
 # Struktura bazy danych
 
-## Baza Danych
+## Baza Danych oraz połączenie
 
 Dane logowania znajdują sie w settings.py
+[Modele są zdefiniowane w pliku models.py](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-Techniczna#modelspy)
+
+Uzupełnij dane:
+- `<DBNAME>`
+- `<USER>`
+- `<PASSWORD>`
+- `<IP>`
 
 ```py
 DATABASES = {
@@ -23,27 +30,40 @@ DATABASES = {
 
 
 ### Pytania
-- `nrpytania`: INTEGER (Primary Key)
+- `nrpytania`: INTEGER (Primary Key) 
+  - Pole całkowite reprezentujące numer pytania (klucz główny). - składa sie kat + podkat + nr_pytania 
 - `tresc`: TEXT
+  - Pole tekstowe reprezentujące treść pytania. - tresc pytania
 - `logika`: TEXT
+  - Pole tekstowe reprezentujące warunki logiczne powiązane z pytaniem. - warunek wyswietlenia pytania
 
 ### Odpowiedzi
 - `odpowiedzi_tresc`: TEXT
+  - Pole tekstowe reprezentujące treść odpowiedzi. - tresc odpowiedzi
 - `pytanie`: INTEGER (Foreign Key -> Pytania.nrpytania)
+  - Pole klucza obcego, powiązane z modelem Pytania. - do jakiego pytania należy
 
 ### Kategoria
 - `nrkat`: SMALLINT (Primary Key)
+  - Pole całkowite reprezentujące numer kategorii (klucz główny). - numer kategorii
 - `kategoria`: VARCHAR(200)
+  - Pole tekstowe reprezentujące nazwę kategorii. - nazwa kategorii
 
 ### Podkategoria
 - `nrpodkat`: INTEGER
+  - Pole całkowite reprezentujące numer podkategorii. - numer podkat
 - `kategoria_id`: SMALLINT (Foreign Key -> Kategoria.nrkat)
+  - Pole klucza obcego, powiązane z modelem Kategoria. - obiekt kategori z którym nie połaczony
 - `podkategoria`: VARCHAR(200)
+  - Pole tekstowe reprezentujące nazwę podkategorii. - nazwa podkat
 
 ### Tekst
 - `kolejnosc`: INTEGER (Primary Key)
+  - Ustala kolejnosc wyświetlania (klucz główny)
 - `nazwa`: TEXT
+  - Nazwa akapitu wyniku
 - `tresc`: TEXT
+  - Tresc z warunkami
 
 
 
