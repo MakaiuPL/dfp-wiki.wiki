@@ -1,8 +1,9 @@
 # Struktura bazy danych
 
-## Baza Danych oraz połączenie
+## Baza danych oraz połączenie
 
 Dane logowania znajdują sie w settings.py
+
 [Modele są zdefiniowane w pliku models.py](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-Techniczna#modelspy)
 
 Uzupełnij dane:
@@ -68,46 +69,7 @@ DATABASES = {
 
 
 # models.py
-
-## Pytania Model
-Model reprezentujący pytania w systemie.
-
-Pola:
-- `nrpytania`: Pole całkowite reprezentujące numer pytania (klucz główny).
-- `tresc`: Pole tekstowe reprezentujące treść pytania.
-- `logika`: Pole tekstowe reprezentujące warunki logiczne powiązane z pytaniem.
-
-
-## Odpowiedzi Model
-Model reprezentujący odpowiedzi na pytania w systemie.
-
-Pola:
-- `odpowiedzi_tresc`: Pole tekstowe reprezentujące treść odpowiedzi.
-- `pytanie`: Pole klucza obcego, powiązane z modelem Pytania.
-
-## Kategoria Model
-Model reprezentujący kategorie w systemie.
-
-Pola:
-- `nrkat`: Pole całkowite reprezentujące numer kategorii (klucz główny).
-- `kategoria`: Pole tekstowe reprezentujące nazwę kategorii.
-
-## Podkategoria Model
-Model reprezentujący podkategorie w systemie.
-
-Pola:
-- `nrpodkat`: Pole całkowite reprezentujące numer podkategorii.
-- `kategoria`: Pole klucza obcego, powiązane z modelem Kategoria.
-- `podkategoria`: Pole tekstowe reprezentujące nazwę podkategorii.
-
-
-## Tekst Model
-Model reprezentujący teksty w systemie.
-
-Pola:
-- `kolejnosc`: Pole całkowite reprezentujące kolejność tekstów (klucz główny).
-- `nazwa`: Pole tekstowe reprezentujące nazwę tekstu.
-- `tresc`: Pole tekstowe reprezentujące treść tekstu.
+Models.py zawiera [struktrure bazy danych](https://github.com/MakaiuPL/dfp-wiki/wiki/Dokumentacja-Techniczna#baza-danych-oraz-po%C5%82%C4%85czenie)
 
 
 # adminvw.py
