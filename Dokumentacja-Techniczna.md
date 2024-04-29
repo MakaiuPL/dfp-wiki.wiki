@@ -1,3 +1,52 @@
+# Struktura bazy danych
+
+## Baza Danych
+
+Dane logowania znajdują sie w settings.py
+
+```py
+DATABASES = {
+    "default": {
+        "ENGINE": "django.db.backends.mysql",
+        'NAME': '<DBNAME>',
+        'USER': '<USER>',
+        'PASSWORD': '<PASSWORD>',
+        'HOST': '<IP>',
+        'PORT': '3306',
+        "OPTIONS": {
+            "init_command": "SET sql_mode='STRICT_TRANS_TABLES'",
+            'charset': 'utf8mb4'
+}
+    }
+}
+```
+
+
+### Pytania
+- `nrpytania`: INTEGER (Primary Key)
+- `tresc`: TEXT
+- `logika`: TEXT
+
+### Odpowiedzi
+- `odpowiedzi_tresc`: TEXT
+- `pytanie`: INTEGER (Foreign Key -> Pytania.nrpytania)
+
+### Kategoria
+- `nrkat`: SMALLINT (Primary Key)
+- `kategoria`: VARCHAR(200)
+
+### Podkategoria
+- `nrpodkat`: INTEGER
+- `kategoria_id`: SMALLINT (Foreign Key -> Kategoria.nrkat)
+- `podkategoria`: VARCHAR(200)
+
+### Tekst
+- `kolejnosc`: INTEGER (Primary Key)
+- `nazwa`: TEXT
+- `tresc`: TEXT
+
+
+
 # models.py
 
 ## Pytania Model
